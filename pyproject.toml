@@ -1,0 +1,26 @@
+[project]
+name = "fastapi-firstproject"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Arthur Benjamin Canela Martins", email = "arthurbcmartinsz@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.168.4",
+    "passlib>=1.9.6",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "python-jose[cryptography]>=3.5.0",
+    "python-multipart>=0.0.37",
+    "sqlalchemy>=2.1.10",
+    "uvicorn>=0.58.0",
+]
+
+[project.scripts]
+fastapi-firstproject = "fastapi_firstproject:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
